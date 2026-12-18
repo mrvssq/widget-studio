@@ -13,12 +13,7 @@
 
 It also has a visual **Builder** where you can make your own widgets without writing code. You can share them through a built-in **Online Catalog**.
 
-<p align="center">
-  <img src="images/templates/modern-digital-clock.png" height="80" alt="Digital Clock widget">
-  <img src="images/templates/weather-dashboard.png" height="80" alt="Weather Dashboard widget">
-  <img src="images/templates/modern-system-dashboard.png" height="80" alt="System Dashboard widget">
-  <img src="images/templates/modern-now-playing.png" height="80" alt="Now Playing widget">
-</p>
+![Widget Studio desktop widgets: clock, calendar, weather, system monitor, music player, notes, photo frame, ping](images/screenshots/widgets-showcase.png)
 
 | | |
 |---|---|
@@ -47,6 +42,16 @@ It also has a visual **Builder** where you can make your own widgets without wri
 - **Share and remix.** Export a widget as a `.wstwidget` file, or publish it to the moderated Online Catalog. Others can install it there, or remix it if you allow remixes.
 - **Light on the PC.** An energy profile (Economy, Balanced, Performance) limits frame rates and video playback. On battery it uses less.
 - **Private by default.** Notes, tasks and photos stay on your PC. Usage statistics are off unless you turn them on. Crash reports are optional. See [Privacy](docs/en/privacy.md).
+
+## Screenshots
+
+**Main window: Ready-made Widgets**
+
+![Main window: Ready-made Widgets](images/screenshots/main-window.png)
+
+**Builder: a weather widget with Size Layouts**
+
+![Builder: a weather widget with Size Layouts](images/screenshots/builder.png)
 
 ## Quick start
 

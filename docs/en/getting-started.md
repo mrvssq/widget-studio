@@ -22,6 +22,8 @@ A short tutorial then shows the main window. You can restart it later in **Setti
 
 ## The main window
 
+![Widget Studio main window](../../images/screenshots/main-window.png)
+
 The rail on the left has these items:
 
 | Item | What it is for |

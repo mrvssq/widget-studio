@@ -13,12 +13,7 @@
 
 Во встроенном визуальном **конструкторе** можно без программирования сделать свои виджеты и поделиться ими через **Онлайн-каталог**.
 
-<p align="center">
-  <img src="images/templates/modern-digital-clock.png" height="80" alt="Виджет «Цифровые часы»">
-  <img src="images/templates/weather-dashboard.png" height="80" alt="Виджет «Погодная панель»">
-  <img src="images/templates/modern-system-dashboard.png" height="80" alt="Виджет «Системная панель»">
-  <img src="images/templates/modern-now-playing.png" height="80" alt="Виджет «Плеер»">
-</p>
+![Виджеты Widget Studio на рабочем столе: часы, календарь, погода, монитор системы, плеер, заметки, фоторамка, пинг](images/screenshots/widgets-showcase.png)
 
 | | |
 |---|---|
@@ -58,6 +53,16 @@
   - Отчёты о сбоях можно отключить.
 
   Подробнее — в разделе [Приватность](docs/ru/privacy.md).
+
+## Скриншоты
+
+**Главное окно: готовые виджеты**
+
+![Главное окно: готовые виджеты](images/screenshots/main-window.png)
+
+**Конструктор: погодный виджет с макетами размеров**
+
+![Конструктор: погодный виджет с макетами размеров](images/screenshots/builder.png)
 
 ## Быстрый старт
 

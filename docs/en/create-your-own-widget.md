@@ -24,6 +24,8 @@ The Builder opens in **its own window** beside the main window. If you close it 
 
 ## 2. Find your way around
 
+![The Builder](../../images/screenshots/builder.png)
+
 ```
 ┌─────────────┬──────────────────────────────┬──────────────┐
 │ Components  │                              │  Inspector   │
