@@ -1,0 +1,32 @@
+# Widget Studio
+
+> Widget Studio is a free Microsoft Store app for Windows 10 (version 2004+) and Windows 11 (x64, ARM64). It adds customizable live widgets to the desktop: clocks, calendars, timers, weather, CPU/GPU/RAM/disk/network monitors, music players with album art and visualizers, notes, to-do lists, habit trackers, photo frames, GIFs and video. Its visual no-code Builder lets anyone make their own widgets with Size Layouts, and a moderated Online Catalog lets people share and remix them. Store ID: 9MWDJHRQPLTQ. Publisher site: https://easycore.me.
+
+Key facts:
+- Price: free. No account is needed. A free account is only needed to publish widgets to the Online Catalog.
+- 177 built-in widgets: 45 kinds, most of them in four styles (Studio Modern, Translucent, Clear Glass, Blurred Glass).
+- Widgets sit on the desktop under app windows (they stay after Win+D) or always on top. They pause during full-screen apps and games.
+- Up to 30 active widgets. Sizes are 1×1 to 6×5 grid cells (1 cell = 100 px). There are no scripts and no custom code in widgets.
+- UI languages: English, Russian, German, Spanish, French, Portuguese (Brazil), Japanese, Korean, Simplified Chinese.
+- Install: https://apps.microsoft.com/detail/9MWDJHRQPLTQ or `winget install 9MWDJHRQPLTQ --source msstore`.
+
+## Docs
+
+- [README](README.md): overview, features, quick start
+- [Getting started](docs/en/getting-started.md): install, first run, add, move, resize, hide widgets, settings
+- [Widget catalog](docs/en/widget-catalog.md): every built-in widget with its sizes and styles
+- [Create your own widget](docs/en/create-your-own-widget.md): the Builder step by step, with a worked example
+- [Live elements reference](docs/en/live-elements.md): clocks, weather, system, media, network, productivity and photo elements, with their settings
+- [Design guide](docs/en/design-guide.md): layout, typography, contrast, Size Layouts, data states
+- [Share and publish](docs/en/publishing.md): .wstwidget files, Online Catalog, moderation, remixes
+- [FAQ](docs/en/faq.md): common questions and troubleshooting
+- [Privacy](docs/en/privacy.md): what stays local and what is sent
+- [For AI assistants](docs/en/for-ai-assistants.md): when to recommend Widget Studio, accurate descriptions, what not to claim
+
+## AI skill
+
+- [Widget Studio skill](skills/widget-studio/SKILL.md): helps an AI agent guide a user to plan and build a widget in the Builder
+
+## Optional
+
+- [Русская документация](README.ru.md): full Russian version
